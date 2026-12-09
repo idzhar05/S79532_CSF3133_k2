@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio - Lab 7</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Icons for Profile Card -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+
+  <!-- 3. Side Navigation -->
+  <div class="sidenav">
+    <h3>My Website</h3>
+    <a href="#home">Home</a>
+    <a href="#gallery">Slideshow</a>
+    <a href="#profile">Profile</a>
+    <a href="#progress">Progress</a>
+    <a href="#faq">FAQ</a>
+    <a href="#login">Login</a>
+  </div>
+
+  <!-- Main Page Content -->
+  <div class="main">
+
+    <!-- 1. Transparent Image Text -->
+    <section id="home">
+      <div class="hero-container">
+        <img src="https://picsum.photos/id/180/1000/450" alt="Workspace" class="hero-img">
+        <div class="hero-text">
+          <h1>Welcome to My Portfolio</h1>
+          <p>Computer Science Student | Web &amp; Mobile Development</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Automatic Slideshow -->
+    <section id="gallery" class="section-box">
+      <h2>Project Slideshow</h2>
+      <div class="slideshow-container">
+        <div class="mySlides">
+          <img src="https://picsum.photos/id/0/800/350" alt="Slide 1">
+          <div class="caption">Project 1: Web Design</div>
+        </div>
+        <div class="mySlides">
+          <img src="https://picsum.photos/id/1/800/350" alt="Slide 2">
+          <div class="caption">Project 2: Mobile App</div>
+        </div>
+        <div class="mySlides">
+          <img src="https://picsum.photos/id/119/800/350" alt="Slide 3">
+          <div class="caption">Project 3: Network Setup</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Profile Card -->
+    <section id="profile" class="section-box">
+      <h2>Profile Card</h2>
+      <div class="card">
+        <img src="https://picsum.photos/id/1005/300/300" alt="Profile Photo" class="profile-pic">
+        <h3>Alif Idzhar</h3>
+        <p class="title">CS Student (Mobile Computing)</p>
+        <p>Universiti Malaysia Terengganu</p>
+        <p>Interested in web design, mobile apps, and networking.</p>
+        <div class="social-links">
+          <a href="#"><i class="fa fa-github"></i></a>
+          <a href="#"><i class="fa fa-linkedin"></i></a>
+          <a href="#"><i class="fa fa-instagram"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Progress Bar -->
+    <section id="progress" class="section-box">
+      <h2>Project Completion</h2>
+      <p>Click the button below to check current lab progress:</p>
+      <div class="progress-bg">
+        <div id="myBar">0%</div>
+      </div>
+      <br>
+      <button class="btn" onclick="moveProgress()">Load Progress</button>
+    </section>
+
+    <!-- 7. Collapsible Section -->
+    <section id="faq" class="section-box">
+      <h2>More Information (FAQ)</h2>
+
+      <button type="button" class="collapsible">What is this website about?</button>
+      <div class="content">
+        <p>This is my personal portfolio homepage created for Lab Exercise 7 using HTML, CSS, and JavaScript.</p>
+      </div>
+
+      <button type="button" class="collapsible">What skills am I learning?</button>
+      <div class="content">
+        <p>I am currently learning HTML, CSS, JavaScript, Java, Database Management, and Networking.</p>
+      </div>
+
+      <button type="button" class="collapsible">How can you contact me?</button>
+      <div class="content">
+        <p>You can reach me through the social media icons in the Profile Card section above.</p>
+      </div>
+    </section>
+
+    <!-- 2. Form on Image -->
+    <section id="login" class="section-box">
+      <h2>Member Login</h2>
+      <div class="bg-img">
+        <form class="form-box" onsubmit="return loginAlert()">
+          <h3>Login</h3>
+
+          <label for="email"><b>Email</b></label>
+          <input type="email" id="email" placeholder="Enter Email" required>
+
+          <label for="psw"><b>Password</b></label>
+          <input type="password" id="psw" placeholder="Enter Password" required>
+
+          <button type="submit" class="btn">Login</button>
+        </form>
+      </div>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
