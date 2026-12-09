@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Web Development Quiz</title>
+    <!-- Link external stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="quiz-container">
+
+        <!-- Header introducing the quiz -->
+        <header>
+            <h1>Web Development Quiz</h1>
+            <p>Answer each multiple-choice question before the timer runs out. Questions are shuffled every round.</p>
+        </header>
+
+        <!-- Main content area -->
+        <main>
+
+            <!-- Start screen section -->
+            <section id="startSection" class="card center-box">
+                <h2>Ready to test your knowledge?</h2>
+                <p>You have <strong>15 seconds</strong> to answer each question.</p>
+                <button type="button" id="startBtn" onclick="startQuiz()">Start Quiz</button>
+            </section>
+
+            <!-- Question, options, and timer section -->
+            <section id="quizSection" class="card hidden">
+                <div class="quiz-status">
+                    <span id="questionCounter">Question 1 of 8</span>
+                    <span id="timerBox">Time Left: <strong id="timer">15</strong>s</span>
+                </div>
+
+                <h2 id="questionText">Question goes here</h2>
+
+                <!-- Answer options injected dynamically by script.js -->
+                <div id="optionsContainer" class="options-list"></div>
+
+                <!-- Action buttons to submit answers and move to the next question -->
+                <div class="controls">
+                    <button type="button" id="submitBtn" onclick="checkAnswer()">Submit Answer</button>
+                    <button type="button" id="nextBtn" onclick="nextQuestion()" disabled>Next Question</button>
+                </div>
+            </section>
+
+            <!-- Real-time feedback section -->
+            <section id="feedbackSection" class="card hidden">
+                <p id="feedbackText"></p>
+            </section>
+
+        </main>
+
+        <!-- Footer displaying the final score after finishing the quiz -->
+        <footer>
+            <p id="scoreDisplay">Complete the quiz to view your final score.</p>
+            <button type="button" id="restartBtn" class="hidden" onclick="startQuiz()">Restart Quiz</button>
+        </footer>
+
+    </div>
+
+    <!-- Link external JavaScript file -->
+    <script src="script.js"></script>
+</body>
+
+</html>
