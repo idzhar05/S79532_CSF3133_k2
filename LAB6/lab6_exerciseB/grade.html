@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Calculator</title>
+    <!-- New: Link external CSS stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h2>Student Grade Calculator</h2>
+
+    <!-- Fixed: Added 'return' so returning false stops the page from reloading -->
+    <form name="gradeForm" onsubmit="return checkMark()">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name"><br>
+
+        <label for="mark">Mark (0-100):</label>
+        <input type="text" id="mark" name="mark"><br>
+
+        <div class="btn-group">
+            <button type="submit">Check Grade</button>
+            <!-- New: Random Mark button (type="button" prevents submitting the form) -->
+            <button type="button" onclick="randomMark()">Random Mark</button>
+        </div>
+    </form>
+
+    <!-- Displays grade result and checked timestamp -->
+    <p id="result"></p>
+
+    <!-- Fixed: Changed showtable() to showTable() to match JS function name -->
+    <button type="button" onclick="showTable()">Show Grade Table</button>
+
+    <div id="tableContainer"></div>
+
+    <!-- Fixed: Changed grades.js to grade.js -->
+    <script src="grade.js"></script>
+</body>
+
+</html>
