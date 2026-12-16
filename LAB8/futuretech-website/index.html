@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FutureTech Solutions | IT Consulting</title>
+
+  <!-- Free Bootswatch Theme (Zephyr - Bootstrap 5) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootswatch@5.3.3/dist/zephyr/bootstrap.min.css" />
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="80">
+
+  <!-- ================= NAVIGATION BAR ================= -->
+  <nav id="mainNav" class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow-sm">
+    <div class="container">
+      <!-- Custom Brand Logo (Inline SVG) -->
+      <a class="navbar-brand d-flex align-items-center fw-bold" href="#home">
+        <svg width="32" height="32" viewBox="0 0 32 32" class="me-2" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="32" height="32" rx="8" fill="#0d6efd" />
+          <path d="M9 10H23V13H13V16H20V19H13V24H9V10Z" fill="#ffffff" />
+        </svg>
+        FutureTech <span class="text-info ms-1">Solutions</span>
+      </a>
+
+      <!-- Mobile Hamburger Toggle -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Navigation Links -->
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= HOME SECTION ================= -->
+  <header id="home" class="hero-section d-flex align-items-center text-white">
+    <div class="container text-center">
+      <span class="badge bg-info text-dark mb-3 px-3 py-2">Next-Gen IT Consulting</span>
+      <h1 class="display-4 fw-bold mb-3">Smart Technology for Growing Businesses</h1>
+      <p class="lead mb-4 mx-auto" style="max-width: 680px;">
+        FutureTech Solutions helps startups and enterprises modernize their infrastructure,
+        secure their networks, and scale faster with reliable cloud and software strategies.
+      </p>
+      <div class="d-flex justify-content-center gap-3 flex-wrap">
+        <a href="#services" class="btn btn-info btn-lg fw-semibold text-dark">Explore Services</a>
+        <a href="#contact" class="btn btn-outline-light btn-lg">Get a Free Consultation</a>
+      </div>
+
+      <!-- Company Highlights -->
+      <div class="row mt-5 pt-4 g-4">
+        <div class="col-md-4">
+          <div class="highlight-box p-3 rounded">
+            <h3 class="fw-bold text-info mb-0">120+</h3>
+            <p class="mb-0 small">Projects Delivered</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="highlight-box p-3 rounded">
+            <h3 class="fw-bold text-info mb-0">99.9%</h3>
+            <p class="mb-0 small">System Uptime</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="highlight-box p-3 rounded">
+            <h3 class="fw-bold text-info mb-0">24/7</h3>
+            <p class="mb-0 small">Dedicated IT Support</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= ABOUT SECTION ================= -->
+  <section id="about" class="py-5 bg-light">
+    <div class="container py-4">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <h6 class="text-primary fw-bold text-uppercase">About FutureTech Solutions</h6>
+          <h2 class="fw-bold mb-3">Empowering Organizations Through Practical Innovation</h2>
+          <p class="text-muted">
+            Founded in 2024, FutureTech Solutions is an agile IT consulting startup dedicated to
+            bridging the gap between complex technology and everyday business goals.
+          </p>
+          <p class="text-muted">
+            <strong>Our Mission:</strong> To deliver secure, scalable, and cost-effective IT solutions
+            that allow businesses to focus on growth while we handle the technology.
+          </p>
+          <ul class="list-unstyled mt-3">
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Certified cloud and network specialists</li>
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Transparent pricing with no hidden fees</li>
+            <li class="mb-2"><i class="bi bi-check-circle-fill text-primary me-2"></i>Tailored roadmaps for startups and SMEs</li>
+          </ul>
+        </div>
+
+        <!-- Interactive Accordion (Enhances Interactivity Rubric) -->
+        <div class="col-lg-6">
+          <div class="accordion shadow-sm" id="aboutAccordion">
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+                  Why Choose FutureTech?
+                </button>
+              </h2>
+              <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#aboutAccordion">
+                <div class="accordion-body text-muted">
+                  We combine enterprise-grade security practices with startup speed, ensuring rapid deployment without sacrificing reliability.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+                  Our Consulting Process
+                </button>
+              </h2>
+              <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#aboutAccordion">
+                <div class="accordion-body text-muted">
+                  1. Discovery &amp; Audit &rarr; 2. Solution Architecture &rarr; 3. Implementation &rarr; 4. Ongoing Monitoring &amp; Support.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SERVICES SECTION ================= -->
+  <section id="services" class="py-5">
+    <div class="container py-4">
+      <div class="text-center mb-5">
+        <h6 class="text-primary fw-bold text-uppercase">What We Offer</h6>
+        <h2 class="fw-bold">Our IT Consulting Services</h2>
+        <p class="text-muted mx-auto" style="max-width: 600px;">
+          Comprehensive technical services designed to keep your business secure, fast, and future-ready.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Service 1 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 border-0 shadow-sm service-card p-3">
+            <div class="card-body">
+              <i class="bi bi-cloud-check fs-1 text-primary mb-3 d-block"></i>
+              <h5 class="card-title fw-bold">Cloud Migration</h5>
+              <p class="card-text text-muted">
+                Seamless transition to AWS, Azure, or Google Cloud with minimal downtime and optimized costs.
+              </p>
+              <button class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#serviceModal"
+                data-service-title="Cloud Migration"
+                data-service-desc="We audit your existing workloads, design a resilient cloud architecture, and handle full data migration with zero data loss.">
+                Learn More
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 border-0 shadow-sm service-card p-3">
+            <div class="card-body">
+              <i class="bi bi-shield-lock fs-1 text-primary mb-3 d-block"></i>
+              <h5 class="card-title fw-bold">Cybersecurity Audits</h5>
+              <p class="card-text text-muted">
+                Vulnerability assessments, firewall hardening, and staff security training to protect company data.
+              </p>
+              <button class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#serviceModal"
+                data-service-title="Cybersecurity Audits"
+                data-service-desc="Our security team performs penetration testing, network audits, and compliance checks to close vulnerabilities before attackers find them.">
+                Learn More
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 border-0 shadow-sm service-card p-3">
+            <div class="card-body">
+              <i class="bi bi-code-slash fs-1 text-primary mb-3 d-block"></i>
+              <h5 class="card-title fw-bold">Custom Web &amp; App Dev</h5>
+              <p class="card-text text-muted">
+                Responsive web platforms and internal business tools built for performance and maintainability.
+              </p>
+              <button class="btn btn-sm btn-outline-primary" data-bs-toggle="modal" data-bs-target="#serviceModal"
+                data-service-title="Custom Web &amp; App Development"
+                data-service-desc="From customer portals to inventory dashboards, we build responsive applications tailored to your exact workflow.">
+                Learn More
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT SECTION ================= -->
+  <section id="contact" class="py-5 bg-light">
+    <div class="container py-4">
+      <div class="text-center mb-5">
+        <h6 class="text-primary fw-bold text-uppercase">Get In Touch</h6>
+        <h2 class="fw-bold">Contact Us</h2>
+        <p class="text-muted">Have a project in mind? Send us an inquiry and our team will respond within 24 hours.</p>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="card border-0 shadow-sm p-4">
+            <!-- Success Alert (Hidden by default, shown via JS) -->
+            <div id="formAlert" class="alert alert-success d-none" role="alert">
+              Thank you! Your inquiry has been received. We will contact you shortly.
+            </div>
+
+            <form id="contactForm" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="fullName" class="form-label fw-semibold">Full Name</label>
+                  <input type="text" class="form-control" id="fullName" placeholder="e.g. Alex Tan" required />
+                  <div class="invalid-feedback">Please enter your full name.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="email" class="form-label fw-semibold">Email Address</label>
+                  <input type="email" class="form-control" id="email" placeholder="name@company.com" required />
+                  <div class="invalid-feedback">Please enter a valid email address.</div>
+                </div>
+                <div class="col-12">
+                  <label for="serviceSelect" class="form-label fw-semibold">Service Needed</label>
+                  <select class="form-select" id="serviceSelect" required>
+                    <option value="" selected disabled>Select a service...</option>
+                    <option value="Cloud Migration">Cloud Migration</option>
+                    <option value="Cybersecurity Audits">Cybersecurity Audits</option>
+                    <option value="Custom Web & App Dev">Custom Web &amp; App Development</option>
+                    <option value="General Inquiry">General IT Consulting</option>
+                  </select>
+                  <div class="invalid-feedback">Please select a service.</div>
+                </div>
+                <div class="col-12">
+                  <label for="message" class="form-label fw-semibold">Message</label>
+                  <textarea class="form-control" id="message" rows="4" placeholder="Tell us about your project..." required></textarea>
+                  <div class="invalid-feedback">Please enter your message.</div>
+                </div>
+                <div class="col-12 text-end">
+                  <button type="submit" class="btn btn-primary px-4 py-2 fw-semibold">
+                    <i class="bi bi-send me-2"></i>Send Inquiry
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="bg-dark text-white text-center py-4">
+    <div class="container">
+      <p class="mb-1 fw-semibold">FutureTech Solutions</p>
+      <p class="mb-0 small text-secondary">&copy; 2026 FutureTech Solutions. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- ================= SERVICE DETAILS MODAL ================= -->
+  <div class="modal fade" id="serviceModal" tabindex="-1" aria-labelledby="serviceModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title fw-bold" id="serviceModalLabel">Service Details</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body" id="serviceModalBody">
+          <!-- Populated dynamically via script.js -->
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <a href="#contact" class="btn btn-primary" data-bs-dismiss="modal">Request Quote</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+</html>

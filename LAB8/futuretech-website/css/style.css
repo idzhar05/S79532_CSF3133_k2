@@ -1,0 +1,39 @@
+/* Smooth scrolling for anchor navigation links */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom Brand Colors */
+:root {
+  --ft-dark: #0b132b;
+  --ft-navy: #1c2541;
+  --ft-accent: #0dcaf0;
+}
+
+/* Hero Section Styling */
+.hero-section {
+  min-height: 100vh;
+  padding-top: 80px;
+  background: linear-gradient(135deg, var(--ft-dark) 0%, var(--ft-navy) 100%);
+}
+
+/* Company Highlight Boxes in Hero */
+.highlight-box {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* Interactive Hover Effect on Service Cards */
+.service-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12) !important;
+}
+
+/* Offset sections so fixed navbar doesn't cover headings */
+section {
+  scroll-margin-top: 70px;
+}
