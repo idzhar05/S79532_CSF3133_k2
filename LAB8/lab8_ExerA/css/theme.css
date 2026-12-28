@@ -1,0 +1,238 @@
+/* Override Bootstrap default theme colours and body font */
+:root {
+    --brand: #0E7490;
+    --bs-primary: #0E7490;
+    --bs-primary-rgb: 14, 116, 144;
+    --brand-dark: #0B3C49;
+    --brand-sand: #FDF6E7;
+    --brand-accent: #F2B544;
+    --brand-accent-hover: #E0A231;
+    --bs-body-color: #22333B;
+    --bs-body-font-family: "Inter", Arial, sans-serif;
+}
+
+/* Smooth scroll when clicking section links */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Offset anchor scrolling so the sticky navbar does not cover section headings */
+section,
+header {
+    scroll-margin-top: 68px;
+}
+
+/* Serif Google Font for headings and navbar brand */
+h1,
+h2,
+h3,
+.navbar-brand {
+    font-family: "Playfair Display", Georgia, serif;
+}
+
+p {
+    line-height: 1.6;
+}
+
+/* Sticky navbar using brand teal */
+.resort-navbar {
+    background-color: var(--brand);
+    box-shadow: 0 2px 10px rgba(11, 60, 73, 0.2);
+}
+
+.navbar-brand {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.resort-navbar .nav-link {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 0.95rem;
+    padding-bottom: 0.35rem;
+}
+
+.resort-navbar .nav-link:hover {
+    color: #ffffff;
+}
+
+/* Highlight active nav link with yellow accent underline */
+.resort-navbar .nav-link.active {
+    color: var(--brand-accent);
+    border-bottom: 2px solid var(--brand-accent);
+}
+
+/* Custom branded button class */
+.btn-brand {
+    background-color: var(--brand-accent);
+    border-color: var(--brand-accent);
+    color: var(--brand-dark);
+    font-weight: 600;
+}
+
+.btn-brand:hover,
+.btn-brand:focus {
+    background-color: var(--brand-accent-hover);
+    border-color: var(--brand-accent-hover);
+    color: var(--brand-dark);
+}
+
+/* Hero carousel slides with background-size: cover and readable white text */
+.hero-slide {
+    min-height: 72vh;
+    padding: 5rem 0;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-slide-1 {
+    background-image: linear-gradient(rgba(11, 60, 73, 0.55), rgba(11, 60, 73, 0.65)),
+        url("../images/hero1.jpg");
+}
+
+.hero-slide-2 {
+    background-image: linear-gradient(rgba(11, 60, 73, 0.55), rgba(11, 60, 73, 0.65)),
+        url("../images/hero2.jpg");
+}
+
+.hero-slide-3 {
+    background-image: linear-gradient(rgba(11, 60, 73, 0.55), rgba(11, 60, 73, 0.65)),
+        url("../images/hero3.jpg");
+}
+
+.hero-title,
+.hero-subtitle {
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+}
+
+/* Section titles and short yellow underline */
+.section-title {
+    color: var(--brand-dark);
+    font-weight: 700;
+}
+
+.accent-bar {
+    width: 56px;
+    height: 3px;
+    background-color: var(--brand-accent);
+    border-radius: 2px;
+}
+
+/* About section feature pills */
+.feature-pill {
+    background-color: var(--brand-sand);
+    color: var(--brand-dark);
+    border: 1px solid #e6d7b9;
+    font-weight: 500;
+    padding: 0.45rem 0.85rem;
+}
+
+/* Warm sand section for rooms and FAQ */
+.section-sand {
+    background-color: var(--brand-sand);
+}
+
+/* Room cards styling */
+.room-card {
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.room-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 22px rgba(11, 60, 73, 0.14);
+}
+
+.room-featured {
+    border: 2px solid var(--brand);
+}
+
+/* Gradient picture banners on top of each room card */
+.room-banner {
+    height: 175px;
+    background-size: cover;
+    background-position: center;
+}
+
+.room-garden {
+    background-image: url("../images/room-garden.jpg");
+}
+
+.room-seaview {
+    background-image: url("../images/room-seaview.jpg");
+}
+
+.room-chalet {
+    background-image: url("../images/room-chalet.jpg");
+}
+
+.badge-popular {
+    background-color: var(--brand-accent);
+    color: var(--brand-dark);
+    font-weight: 600;
+}
+
+/* FAQ accordion overrides */
+.faq-heading {
+    color: var(--brand-dark);
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #edf7f9;
+    color: var(--brand-dark);
+}
+
+.accordion-button:focus {
+    box-shadow: 0 0 0 0.2rem rgba(14, 116, 144, 0.2);
+}
+
+/* Form focus colours matching sea teal */
+.form-control:focus,
+.form-select:focus,
+.form-check-input:focus {
+    border-color: var(--brand);
+    box-shadow: 0 0 0 0.2rem rgba(14, 116, 144, 0.2);
+}
+
+.form-check-input:checked {
+    background-color: var(--brand);
+    border-color: var(--brand);
+}
+
+/* Modal accent styling */
+.modal-brand-header {
+    background-color: var(--brand-dark);
+}
+
+.offer-code-box {
+    background-color: var(--brand-sand);
+    border: 1px dashed var(--brand);
+}
+
+/* Dark sea-teal footer */
+.resort-footer {
+    background-color: var(--brand-dark);
+    color: #cbd5e1;
+}
+
+.footer-links a {
+    color: #cbd5e1;
+    text-decoration: underline;
+}
+
+.footer-links a:hover {
+    color: var(--brand-accent);
+}
+
+.footer-divider {
+    border-color: rgba(255, 255, 255, 0.15);
+}
+
+.about-img {
+    width: 100%;
+    max-height: 360px;
+    object-fit: cover;
+}
