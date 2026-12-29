@@ -1,0 +1,234 @@
+/* Custom theme colours matched to the dark desk hero image */
+:root {
+    --bs-primary: #0891b2;
+    --bs-primary-rgb: 8, 145, 178;
+    --bs-body-font-family: "Inter", Arial, sans-serif;
+    --bs-body-color: #1f2933;
+    --brand-dark: #11181c;
+    --brand-slate: #1b252c;
+    --brand-cyan: #0891b2;
+    --brand-cyan-dark: #0e7490;
+    --brand-accent: #f59e0b;
+    --brand-accent-hover: #d97706;
+}
+
+/* Smooth scrolling when jumping between sections */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Leave space at the top so the sticky navbar does not block headings */
+header,
+section {
+    scroll-margin-top: 70px;
+}
+
+/* Poppins Google Font for headings and store name */
+h1,
+h2,
+h3,
+h4,
+h5,
+.navbar-brand {
+    font-family: "Poppins", sans-serif;
+}
+
+/* Set paragraph line spacing to 1.6 for easier reading */
+p {
+    line-height: 1.6;
+}
+
+/* Dark matte navbar matching the hero desk background */
+.brand-navbar {
+    background-color: var(--brand-dark);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+}
+
+.navbar-brand {
+    font-size: 1.4rem;
+    font-weight: 700;
+    text-align: center;
+    color: #ffffff;
+}
+
+/* Small square TZ logo badge in the navbar */
+.brand-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    background-color: var(--brand-accent);
+    color: var(--brand-dark);
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.navbar-nav .nav-link {
+    color: rgba(255, 255, 255, 0.8);
+    font-weight: 500;
+    padding-bottom: 0.35rem;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #ffffff;
+}
+
+/* Warm amber highlight for the current active page link */
+.navbar-nav .nav-link.active {
+    color: var(--brand-accent);
+    border-bottom: 2px solid var(--brand-accent);
+}
+
+/* Cart button and counter badge in the navbar */
+.btn-cart {
+    background-color: var(--brand-accent);
+    color: var(--brand-dark);
+    font-weight: 600;
+    border: none;
+    padding: 0.4rem 1rem;
+    border-radius: 8px;
+}
+
+.btn-cart:hover {
+    background-color: var(--brand-accent-hover);
+    color: var(--brand-dark);
+}
+
+.cart-badge {
+    background-color: #ffffff;
+    color: var(--brand-dark);
+    border: 1px solid #cbd5e1;
+    font-size: 0.7rem;
+}
+
+/* Hero banner with dark slate-to-cyan cover background and white text */
+.hero-section {
+    background-image: linear-gradient(125deg, #0c1216 0%, #16222a 60%, #0e4a5c 100%);
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-subtext {
+    color: #cbd5e1;
+    max-width: 540px;
+}
+
+/* Subtle border so the dark hero photo blends smoothly into the header */
+.hero-img {
+    width: 100%;
+    max-width: 440px;
+    max-height: 295px;
+    object-fit: cover;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+/* Branded amber and cyan buttons replacing default Bootstrap blue */
+.btn-accent {
+    background-color: var(--brand-accent);
+    border-color: var(--brand-accent);
+    color: var(--brand-dark);
+    font-weight: 600;
+}
+
+.btn-accent:hover,
+.btn-accent:focus {
+    background-color: var(--brand-accent-hover);
+    border-color: var(--brand-accent-hover);
+    color: var(--brand-dark);
+}
+
+.btn-primary {
+    background-color: var(--brand-cyan);
+    border-color: var(--brand-cyan);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: var(--brand-cyan-dark);
+    border-color: var(--brand-cyan-dark);
+}
+
+/* Section heading with warm amber underline */
+.section-heading {
+    display: inline-block;
+    color: var(--brand-dark);
+    padding-bottom: 0.45rem;
+    margin-bottom: 0.75rem;
+    border-bottom: 3px solid var(--brand-accent);
+}
+
+/* Product cards with fixed syntax and smooth hover lift */
+.card {
+    margin-bottom: 20px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 22px rgba(17, 24, 28, 0.16);
+}
+
+/* Card top gradients using dark slate, monitor cyan, and lamp amber */
+.product-banner {
+    height: 180px;
+    background-size: cover;
+    background-position: center;
+}
+
+.banner-mouse {
+    background-image: url("../assets/images/mouse.jpg");
+}
+
+.banner-hub {
+    background-image: url("../assets/images/hub.jpg");
+}
+
+.banner-stand {
+    background-image: url("../assets/images/stand.jpg");
+}
+
+.price-tag {
+    color: var(--brand-cyan-dark);
+    font-weight: 700;
+    font-size: 1.05rem;
+}
+
+/* Light cool tint for the contact section */
+.contact-section {
+    background-color: #f1f5f9;
+}
+
+.form-control:focus {
+    border-color: var(--brand-cyan);
+    box-shadow: 0 0 0 0.2rem rgba(8, 145, 178, 0.2);
+}
+
+/* Dark footer matching the top navigation bar */
+.site-footer {
+    background-color: var(--brand-dark);
+    color: #cbd5e1;
+    text-align: center;
+    padding: 20px;
+}
+
+.footer-links a {
+    color: #e2e8f0;
+    text-decoration: none;
+    margin-left: 1rem;
+    font-size: 0.9rem;
+}
+
+.footer-links a:first-child {
+    margin-left: 0;
+}
+
+.footer-links a:hover {
+    color: var(--brand-accent);
+    text-decoration: underline;
+}
